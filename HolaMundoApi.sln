@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HolaMundoApi", "HolaMundoApi\HolaMundoApi.csproj", "{1049580D-4647-4D49-BC63-EDD07AFAA79D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Peliculas", "Peliculas\Peliculas.csproj", "{B33054EC-EE24-4B27-AA3F-267A677E8FDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1049580D-4647-4D49-BC63-EDD07AFAA79D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1049580D-4647-4D49-BC63-EDD07AFAA79D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1049580D-4647-4D49-BC63-EDD07AFAA79D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1049580D-4647-4D49-BC63-EDD07AFAA79D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B33054EC-EE24-4B27-AA3F-267A677E8FDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B33054EC-EE24-4B27-AA3F-267A677E8FDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B33054EC-EE24-4B27-AA3F-267A677E8FDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B33054EC-EE24-4B27-AA3F-267A677E8FDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EB72C49F-FB0A-4D5C-957A-7AF3CFC887E6}
+	EndGlobalSection
+EndGlobal
